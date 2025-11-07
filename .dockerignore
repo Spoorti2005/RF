@@ -1,0 +1,10 @@
+.git
+.gitignore
+README.txt
+*.md
+*.bat
+.vscode
+.idea
+node_modules
+
+
